@@ -22,14 +22,14 @@ guides with lab data, lab projects and posts. I also build small tools that make
 ### Certifications
 
 <p>
-  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/SPLK--1002-Splunk%20Core%20Certified%20Power%20User-181818?style=flat-square&labelColor=41AB5D" alt="SPLK-1002: Splunk Core Certified Power User"></a>
-  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/eCTHPv2-Certified%20Threat%20Hunting%20Professional-181818?style=flat-square&labelColor=41AB5D" alt="eCTHPv2: Certified Threat Hunting Professional"></a>
-  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/RHCSA-Red%20Hat%20Certified%20System%20Administrator-181818?style=flat-square&labelColor=41AB5D" alt="RHCSA: Red Hat Certified System Administrator"></a>
-  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/SAL1-TryHackMe%20Security%20Analyst%20Level%201-181818?style=flat-square&labelColor=41AB5D" alt="SAL1: TryHackMe Security Analyst Level 1"></a>
-  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/CompTIA-A%2B-181818?style=flat-square&labelColor=41AB5D" alt="CompTIA A+"></a>
+  <a href="https://www.credly.com/badges/44e7a509-f770-46d5-b1be-885821e7a53e/public_url"><img src="assets/badges/splk-1002.png" width="110" alt="SPLK-1002: Splunk Core Certified Power User" title="SPLK-1002: Splunk Core Certified Power User"></a>
+  <a href="https://www.credly.com/badges/b7fc1f92-1619-4eb7-9946-6801d6101657/public_url"><img src="assets/badges/rhcsa.png" width="110" alt="RHCSA: Red Hat Certified System Administrator" title="RHCSA: Red Hat Certified System Administrator"></a>
+  <a href="https://www.credly.com/badges/9d1984b9-8996-4b45-9225-0cb398fcceb8/public_url"><img src="assets/badges/sal1.png" width="110" alt="SAL1: TryHackMe Security Analyst Level 1" title="SAL1: TryHackMe Security Analyst Level 1"></a>
+  <a href="https://www.credly.com/badges/2221d1bd-ac6d-4f05-89ed-04fd2da4ed4a/public_url"><img src="assets/badges/comptia-a-plus.png" width="110" alt="CompTIA A+" title="CompTIA A+"></a>
 </p>
 
-<sub>In progress: Splunk Enterprise Certified Admin (SPLK-1003) · Microsoft SC-200 · <a href="https://www.credly.com/users/samirzayev">Verify on Credly</a></sub>
+<sub>Also: eCTHPv2, Certified Threat Hunting Professional (INE). In progress: Splunk Enterprise Certified Admin
+(SPLK-1003) · Microsoft SC-200. <a href="https://www.credly.com/users/samirzayev">All badges on Credly</a></sub>
 
 ### Stack
 
