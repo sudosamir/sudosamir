@@ -30,7 +30,7 @@ guides with lab data, lab projects and posts. I also build small tools that make
 </p>
 
 <sub>In progress: Splunk Enterprise Certified Admin
-(SPLK-1003) · Microsoft SC-200. <a href="https://www.credly.com/users/samirzayev">All badges on Credly</a></sub>
+(SPLK-1003) · Microsoft SC-200. <a href="https://www.credly.com/users/sudosamir">All badges on Credly</a></sub>
 
 ### Stack
 
