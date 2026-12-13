@@ -12,12 +12,9 @@ guides with lab data, lab projects and posts. I also build small tools that make
 
 ### Projects
 
-| | |
-|---|---|
-| **[usage-bar](https://github.com/sudosamir/usage-bar)** | Your Claude usage at a glance: context, tokens and 5h/7d limits in a row above the prompt of the VS Code Claude panel. One-line install. |
-| **[splunk-journey](https://github.com/sudosamir/splunk-journey)** | A Splunk learning journal: course notes, a study guide, runbooks and a lab journal of a distributed Splunk Enterprise Security deployment in Azure. |
-| **[splunk-engineering-notes](https://github.com/sudosamir/splunk-engineering-notes)** | Splunk distributed architecture: security engineering study notes. |
-| **[sudosamir.com](https://sudosamir.com)** | Study guides, lab projects and posts on Splunk and security operations. |
+- **[usage-bar](https://github.com/sudosamir/usage-bar)**: your Claude usage at a glance. Context, tokens and 5h/7d
+  limits in a row above the prompt of the VS Code Claude panel. One-line install.
+- **[sudosamir.com](https://sudosamir.com)**: study guides, lab projects and posts on Splunk and security operations.
 
 ### Stack
 
