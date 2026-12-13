@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="215" viewBox="0 0 860 215" role="img" aria-label="sudo whoami: samir, threat detection engineer on the way to SIEM architect, Splunk">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="215" viewBox="0 0 860 215" role="img" aria-label="sudo whoami: samir, cybersecurity engineer, security operations and detection engineering">
   <style>
     .t{font:15px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#c9d1d9}
     .p{fill:#8ce060}.d{fill:#6e7681}.a{fill:#58a6ff}.h{font-weight:700;font-size:30px;fill:#8ce060}
@@ -12,6 +12,6 @@
   <text x="430" y="27" text-anchor="middle" class="t d" style="font-size:12px">samir@sudosamir: ~</text>
   <text x="28" y="68" class="t l l1"><tspan class="p">$</tspan> sudo whoami</text>
   <text x="28" y="108" class="t h l l2">samir</text>
-  <text x="28" y="140" class="t l l3"><tspan class="d">#</tspan> threat detection engineer → SIEM architect · Splunk</text>
+  <text x="28" y="140" class="t l l3"><tspan class="d">#</tspan> cybersecurity engineer · security operations &amp; detection engineering</text>
   <text x="28" y="182" class="t l l4"><tspan class="p">$</tspan> <tspan class="c">▍</tspan></text>
 </svg>

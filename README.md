@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="sudo whoami: samir, threat detection engineer on the way to SIEM architect, Splunk" width="100%">
+  <img src="assets/banner.svg" alt="sudo whoami: samir, cybersecurity engineer, security operations and detection engineering" width="100%">
 </p>
 
 <p align="center">
   <a href="https://sudosamir.com"><img src="https://img.shields.io/badge/sudosamir.com-0d1117?style=for-the-badge&logo=firefoxbrowser&logoColor=8ce060" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/sudosamir"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"></a>
 </p>
 
 ### `> cat about.txt`
 
-I'm a threat detection engineer working toward SIEM architecture: building and running Splunk, writing
-detections, and learning how attackers move so I can catch them sooner. I write things down in public as I learn, and I build small tools that
-make my day easier.
+I'm a cybersecurity engineer focused on security operations and detection engineering. At work I write and tune
+Splunk detections; as a teaching assistant I help students through hands-on SOC, Windows and Linux labs. I write
+things down in public as I learn, and I build small tools that make my day easier.
 
 ### `> ls ~/projects`
 
