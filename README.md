@@ -23,7 +23,7 @@ guides with lab data, lab projects and posts. I also build small tools that make
 
 <p>
   <a href="https://www.credly.com/badges/44e7a509-f770-46d5-b1be-885821e7a53e/public_url"><img src="assets/badges/splk-1002.png" width="110" alt="SPLK-1002: Splunk Core Certified Power User" title="SPLK-1002: Splunk Core Certified Power User"></a>
-  <a href="https://certs.ine.com/9b737edb-3b86-4337-a209-02e164c019b1"><img src="assets/badges/ecthp.png" height="110" alt="eCTHPv2: Certified Threat Hunting Professional (INE)" title="eCTHPv2: Certified Threat Hunting Professional (INE)"></a>
+  <a href="https://certs.ine.com/9b737edb-3b86-4337-a209-02e164c019b1"><img src="assets/badges/ecthp.png" width="110" alt="eCTHPv2: Certified Threat Hunting Professional (INE)" title="eCTHPv2: Certified Threat Hunting Professional (INE)"></a>
   <a href="https://www.credly.com/badges/b7fc1f92-1619-4eb7-9946-6801d6101657/public_url"><img src="assets/badges/rhcsa.png" width="110" alt="RHCSA: Red Hat Certified System Administrator" title="RHCSA: Red Hat Certified System Administrator"></a>
   <a href="https://www.credly.com/badges/9d1984b9-8996-4b45-9225-0cb398fcceb8/public_url"><img src="assets/badges/sal1.png" width="110" alt="SAL1: TryHackMe Security Analyst Level 1" title="SAL1: TryHackMe Security Analyst Level 1"></a>
   <a href="https://www.credly.com/badges/2221d1bd-ac6d-4f05-89ed-04fd2da4ed4a/public_url"><img src="assets/badges/comptia-a-plus.png" width="110" alt="CompTIA A+" title="CompTIA A+"></a>
