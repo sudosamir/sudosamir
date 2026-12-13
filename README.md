@@ -19,10 +19,22 @@ guides with lab data, lab projects and posts. I also build small tools that make
   limits in a row above the prompt of the VS Code Claude panel. One-line install.
 - **[sudosamir.com](https://sudosamir.com)**: study guides, lab projects and posts on Splunk and security operations.
 
+### Certifications
+
+<p>
+  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/SPLK--1002-Splunk%20Core%20Certified%20Power%20User-181818?style=flat-square&labelColor=41AB5D" alt="SPLK-1002: Splunk Core Certified Power User"></a>
+  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/eCTHPv2-Certified%20Threat%20Hunting%20Professional-181818?style=flat-square&labelColor=41AB5D" alt="eCTHPv2: Certified Threat Hunting Professional"></a>
+  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/RHCSA-Red%20Hat%20Certified%20System%20Administrator-181818?style=flat-square&labelColor=41AB5D" alt="RHCSA: Red Hat Certified System Administrator"></a>
+  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/SAL1-TryHackMe%20Security%20Analyst%20Level%201-181818?style=flat-square&labelColor=41AB5D" alt="SAL1: TryHackMe Security Analyst Level 1"></a>
+  <a href="https://www.credly.com/users/samirzayev"><img src="https://img.shields.io/badge/CompTIA-A%2B-181818?style=flat-square&labelColor=41AB5D" alt="CompTIA A+"></a>
+</p>
+
+<sub>In progress: Splunk Enterprise Certified Admin (SPLK-1003) · Microsoft SC-200 · <a href="https://www.credly.com/users/samirzayev">Verify on Credly</a></sub>
+
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Splunk-181818?style=flat-square&logo=splunk&logoColor=41AB5D" alt="Splunk">
+  <img src="https://img.shields.io/badge/Splunk-181818?style=flat-square" alt="Splunk">
   <img src="https://img.shields.io/badge/Azure-181818?style=flat-square&logo=microsoftazure&logoColor=EDEDED" alt="Azure">
   <img src="https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux&logoColor=EDEDED" alt="Linux">
   <img src="https://img.shields.io/badge/Bash-181818?style=flat-square&logo=gnubash&logoColor=41AB5D" alt="Bash">
