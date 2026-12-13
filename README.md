@@ -12,6 +12,9 @@ guides with lab data, lab projects and posts. I also build small tools that make
 
 ### Projects
 
+- **[splunk-enterprise-on-azure](https://github.com/sudosamir/splunk-enterprise-on-azure)**: a documented build of
+  distributed Splunk Enterprise on Microsoft Azure, from one instance to indexer and search head clusters. Every
+  decision, problem and lesson is written down.
 - **[usage-bar](https://github.com/sudosamir/usage-bar)**: your Claude usage at a glance. Context, tokens and 5h/7d
   limits in a row above the prompt of the VS Code Claude panel. One-line install.
 - **[sudosamir.com](https://sudosamir.com)**: study guides, lab projects and posts on Splunk and security operations.
